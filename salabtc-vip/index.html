@@ -2,14 +2,14 @@
 <html lang="pt-BR"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080b0c">
-  <title>Sala BTC VIP — Operações de Bitcoin ao vivo, com entrada, stop e alvo</title>
-  <meta name="description" content="Minhas operações de Bitcoin na WEEX chegam em segundos no Discord da Sala BTC VIP: entrada, stop, alvo, ajustes e resultado. Mais análises, agenda macro, notícias, comunidade e cursos por R$47/mês.">
+  <title>Sala BTC VIP — Operações, gestão e contexto para o Bitcoin</title>
+  <meta name="description" content="Acompanhe minhas operações de Bitcoin, stops e alvos com % do lote, análises e agenda macro no Discord. Aulas na Hubla. Sala BTC VIP por R$47/mês.">
   <link rel="canonical" href="https://luistaira.com/salabtc-vip/">
-  <meta property="og:title" content="Sala BTC VIP — eu entro no trade, você vê na hora">
-  <meta property="og:description" content="Operações reais de Bitcoin ao vivo no Discord, com entrada, stop, alvo e resultado. R$47/mês, sem fidelidade.">
+  <meta property="og:title" content="Sala BTC VIP — acompanhe o trade, da entrada à saída">
+  <meta property="og:description" content="Operações de Bitcoin, gestão por níveis e contexto macro no Discord. Análises, comunidade e aulas incluídas por R$47/mês, sem fidelidade.">
   <meta property="og:url" content="https://luistaira.com/salabtc-vip/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://luistaira.com/salabtc-vip/assets/discord-sinais.jpg">
+  <meta property="og:image" content="https://luistaira.com/salabtc-vip/assets/discord-sinais-03dez.png">
   <style>
     :root{--bg:#080b0c;--panel:#101516;--panel2:#151c1d;--text:#f4f7f6;--muted:#a0acab;--line:rgba(255,255,255,.10);--green:#24e0a2;--red:#f2555f;--amber:#f0b232;--max:1160px;}
     *{box-sizing:border-box;}html{scroll-behavior:smooth;}
@@ -186,22 +186,45 @@
       .scam{grid-template-columns:1fr;gap:8px;}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none!important;}}
+
+    /* Revisão local 03/12: gestão e macro em destaque; sem promessa de latência. */
+    .skip-link{position:absolute;left:16px;top:-80px;z-index:30;background:var(--green);color:#04110d;padding:12px 18px;border-radius:8px;font-weight:700}.skip-link:focus{top:12px}
+    .hero h1{font-size:clamp(40px,4.9vw,63px);line-height:1.08}.hero-note{max-width:580px;line-height:1.7}.hero-card{width:min(380px,96%)}
+    .op .op-grid{font-size:14px}.op .op-grid b{font-size:13px}.op .op-foot{font-size:12px;line-height:1.55}.portrait-label span{font-size:14px}.portrait-label{bottom:126px}
+    section{padding:74px 0}.timeline{grid-template-columns:repeat(4,minmax(0,1fr))}.timeline .tl:last-child{grid-column:auto}.tl p,.item p,.shot p,.join p{font-size:16px}
+    .section-lead{color:var(--muted);font-size:18px;line-height:1.75}.section-lead b{color:var(--text)}
+    .management{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}.management>*{min-width:0}.benefits{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:18px;color:#b4bfbc;font-size:16px;line-height:1.7}.benefits li{padding-left:17px;border-left:2px solid #24e0a255}.benefits b{color:var(--text)}
+    .level-card{margin:0;background:var(--panel);border:1px solid #24e0a23d;border-radius:20px;padding:26px}.level-card h3{font-size:23px;line-height:1.25;margin:12px 0}.level-card figcaption>p,.level-note{font-size:14px;color:var(--muted);line-height:1.7}.level-row{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}.level-row>b{color:#ffb6ba}.level-row>span{font-variant-numeric:tabular-nums}.level-row>strong{font-size:14px;color:var(--green);white-space:nowrap}.level-note{margin-bottom:0}
+    #agenda-macro{border-block:1px solid var(--line);background:linear-gradient(120deg,#101b1766,#080b0c)}.macro-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.macro-step{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}.macro-step.featured{border-color:#24e0a266;background:linear-gradient(145deg,#15332a,#101516)}.macro-label{font-size:14px;color:var(--green);font-weight:750}.macro-step h3{font-size:24px;line-height:1.2;letter-spacing:-.03em;margin:16px 0 12px}.macro-step p{color:#b4bfbc;font-size:16px;line-height:1.75;margin:0}.bullish{color:#68e5b3}.bearish{color:#ff9ca5}
+    .panel-access{padding:32px;border-radius:20px;border:1px solid #24e0a247;background:linear-gradient(145deg,#142820,#101516)}.panel-access h3{font-size:32px;line-height:1.17;letter-spacing:-.04em;margin:18px 0}.panel-access>p{font-size:16px;color:var(--muted);line-height:1.7}.panel-access b{color:var(--text)}.panel-access .button{margin-top:8px}.panel-access .note{font-size:14px}
+    .grid>*{min-width:0}.offer-list{font-size:16px}.final-box .button{flex-shrink:0}.checkout-note,.badges span{font-size:14px}
+    .offer-heading{grid-column:1/-1}.offer-card{row-gap:24px}.offer-details .offer-list{margin-top:0}
+    @media(max-width:620px){.offer-heading{order:0}.price-block{order:1}.offer-details{order:2}.price-block{padding:24px 20px}.offer-card{gap:24px}}
+    @media(max-width:1000px){.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.management{gap:28px}.macro-step{padding:22px}}
+    @media(max-width:900px){.management{grid-template-columns:1fr}.macro-grid{grid-template-columns:1fr}.level-card{max-width:600px;width:100%;margin-inline:auto}.hero h1{max-width:640px}.portrait-label{bottom:126px}}
+    @media(max-width:620px){section{padding:54px 0}.hero h1{font-size:38px;line-height:1.1}.hero-grid{gap:32px}.hero .lead{line-height:1.75}.hero-note,.ticker-item{font-size:14px}.hero-card{width:100%}.portrait-frame{height:390px}.portrait-label{bottom:122px;left:18px}.op .op-grid{grid-template-columns:repeat(2,minmax(0,1fr));font-size:14px}.op .op-title{font-size:14px}.hero-card .op-tag{font-size:12px}.portrait-label span{font-size:12px}.timeline{grid-template-columns:1fr}.level-card{padding:22px 18px}.level-row{grid-template-columns:1fr 1fr;gap:5px 10px}.level-row>strong{grid-column:2;grid-row:auto}.level-row>span{text-align:right}.level-row>strong{text-align:right}.level-row>b{grid-row:span 2}.level-card h3{font-size:22px}.management{gap:22px}.panel-access{padding:26px 22px}.panel-access h3{font-size:28px}.section-head{margin-bottom:26px}.macro-step h3{font-size:23px}.final-box h2{font-size:30px}.offer-card h2{font-size:32px}.eyebrow{font-size:13px;letter-spacing:.09em}.section-lead{font-size:17px}.proof{gap:28px}}
+
+    /* Capturas reais enviadas em 03/12: macro e perda com contexto próprio. */
+    .macro-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:start}.macro-layout>*{min-width:0}.macro-layout .macro-grid{grid-template-columns:1fr;gap:14px}.macro-layout .macro-step{padding:22px 24px}.macro-layout .macro-step h3{font-size:22px;margin:10px 0}.macro-layout .shot figcaption{padding:20px 22px}.loss-example .button{margin-top:18px}.loss-example .note{margin-top:15px;font-size:14px}.proof{align-items:start}
+    @media(max-width:900px){.macro-layout{grid-template-columns:1fr}.macro-layout .macro-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:620px){.macro-layout .macro-grid{grid-template-columns:1fr}.macro-layout .macro-step{padding:22px}.loss-example figcaption{padding:22px}.loss-example .button{width:100%}}
   </style>
 </head><body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
   <header class="topbar"><div class="wrap nav">
     <a class="brand" href="#inicio" aria-label="Sala BTC VIP — início"><span class="brand-mark" aria-hidden="true">₿</span><span>SALA BTC <span class="vip">VIP</span><small>com Luis Taira</small></span></a>
-    <nav class="navlinks" aria-label="Navegação principal"><a href="#por-dentro">Por dentro</a><a href="#incluido">O que está incluído</a><a href="#transparencia">Transparência</a><a href="#duvidas">Dúvidas</a></nav>
+    <nav class="navlinks" aria-label="Navegação principal"><a href="#por-dentro">Por dentro</a><a href="#agenda-macro">Agenda macro</a><a href="#incluido">O que está incluído</a><a href="#duvidas">Dúvidas</a></nav>
     <a class="button ghost" href="#assinatura">Quero entrar</a>
   </div></header>
 
-  <main>
+  <main id="conteudo">
     <section class="hero" id="inicio"><div class="wrap hero-grid">
       <div>
-        <div class="eyebrow">Sala BTC VIP · Agora no Discord</div>
-        <h1>Eu entro no trade.<br><span>Você vê na mesma hora.</span></h1>
-        <p class="lead">Minhas operações de Bitcoin na WEEX chegam ao seu celular <b>em segundos</b>, com <b>entrada, stop e alvo</b>. Cada stop movido, cada saída e o resultado final aparecem no mesmo card, publicados pelo robô com os dados da corretora. Não tem print postado depois que o preço já andou.</p>
-        <div class="hero-actions"><a class="button big" href="#assinatura">Quero entrar na VIP · R$47/mês</a><a class="button ghost big" href="#por-dentro">Ver a sala por dentro</a></div>
-        <div class="hero-note">Também incluídos: análises, agenda macro com aviso, notícias, comunidade e cursos. Sem fidelidade.</div>
+        <div class="eyebrow">Sala BTC VIP · com Luis Taira</div>
+        <h1>Veja como eu opero Bitcoin.<br><span>Da entrada à saída.</span></h1>
+        <p class="lead">Na Sala BTC VIP, você acompanha minhas operações em BTCUSDT na WEEX: <b>entrada, stops, alvos, ajustes e encerramento</b>. O robô mantém o card no Discord atualizado com os dados da corretora. Você acompanha a gestão e decide se e como operar.</p>
+        <div class="hero-actions"><a class="button big" href="#assinatura">Entrar na Sala BTC VIP · R$47/mês</a><a class="button ghost big" href="#por-dentro">Ver a sala por dentro</a></div>
+        <div class="hero-note">Sinais, análises, contexto macro e comunidade no Discord. Aulas na Hubla. Uma assinatura mensal, sem fidelidade.</div>
       </div>
       <div class="portrait-stage" aria-label="Retrato de Luis Taira com o card de uma operação real">
         <div class="portrait-glow"></div>
@@ -210,94 +233,101 @@
         <div class="op" role="img" aria-label="Card da operação 20: venda BTCUSDT, entrada 60.100,0, saída 59.071,2, resultado mais 1,71 por cento">
           <div class="op-title">#020 · Venda (SHORT) BTCUSDT · Encerrada</div>
           <div class="op-grid"><div><b>Entrada</b>60.100,0</div><div><b>Último stop</b>59.857,6</div><div><b>Último alvo</b>58.650,0</div><div><b>Saída</b>59.071,2</div><div><b>Resultado</b><span class="gain">+1,71%</span></div></div>
-          <div class="op-foot">Sala BTC · WEEX · publicado pelo robô direto da corretora</div>
+          <div class="op-foot">Operação individual selecionada · resultado bruto, sem alavancagem.</div>
         </div></div>
       </div>
     </div></section>
 
     <div class="ticker"><div class="wrap ticker-inner">
-      <div class="ticker-item"><b>Sinais ao vivo</b>Direto da minha conta na WEEX</div>
-      <div class="ticker-item"><b>Stop e alvo sempre atuais</b>O card se atualiza sozinho</div>
-      <div class="ticker-item"><b>Agenda macro</b>Aviso 15 min antes do evento</div>
-      <div class="ticker-item"><b>Gains e losses</b>Tudo no painel de desempenho</div>
+      <div class="ticker-item"><b>Operações reais</b>Dados da minha conta na WEEX</div>
+      <div class="ticker-item"><b>Gestão por níveis</b>Stops, alvos e % do lote</div>
+      <div class="ticker-item"><b>Contexto macro</b>Antes e depois da divulgação</div>
+      <div class="ticker-item"><b>R$47/mês</b>Discord + aulas na Hubla</div>
     </div></div>
 
-    <section id="diferenca"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">Por que é diferente</div><h2>Sinal bom é o que<br>chega a tempo.</h2><p>Se você já entrou num grupo de sinais, conhece o roteiro: o print aparece quando o preço já andou, o stop some quando dá errado e só o gain é comemorado. A VIP foi montada para ser o contrário disso.</p></div>
-      <div class="compare">
-        <div class="compare-col bad"><h3>O roteiro de sempre</h3><ul>
-          <li>“Entrei!” postado minutos depois, com o preço já longe da entrada</li>
-          <li>Stop vago ou nenhum stop, e você fica sem saber quando sair</li>
-          <li>Mudança de plano no meio do caminho que ninguém avisa</li>
-          <li>Loss esquecido e gain repostado várias vezes</li>
-        </ul></div>
-        <div class="compare-col good"><h3>Na Sala BTC VIP</h3><ul>
-          <li>O card nasce quando a ordem executa na corretora, com o preço da execução</li>
-          <li>Stop e alvo no card desde o começo, e eles se atualizam sozinhos</li>
-          <li>Stop movido ou alvo ajustado vira aviso no seu celular</li>
-          <li>Encerrou? Saída e resultado no card, seja gain ou loss, e a operação vai para o painel</li>
-        </ul></div>
-      </div>
-    </div></section>
 
     <section id="por-dentro"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">Por dentro da sala</div><h2>É isso que você vê<br>no Discord.</h2><p>Prints reais do servidor da Sala BTC, de 2 de dezembro de 2026. Toque para ampliar.</p></div>
+      <div class="section-head"><div class="eyebrow">Por dentro da sala</div><h2>É isso que você vê<br>no Discord.</h2><p>Sinais, análises e notícias têm seus próprios canais. Veja exemplos reais do servidor; a data de cada registro está na legenda. Toque nas imagens para ampliar.</p></div>
       <div class="shots">
-        <figure class="shot"><a href="assets/discord-sinais.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar print do canal de sinais"><img src="assets/discord-sinais.jpg" alt="Canal de sinais: card da operação 20 encerrada com entrada, stop, alvo, saída e resultado de +1,71%, tópico de dúvidas e uma ordem limite pendente" width="872" height="725" loading="lazy"></a>
-          <figcaption><h3>📈 #sinais</h3><p>A operação #020 completa: entrada, último stop, último alvo, saída e <b>+1,71%</b>. Logo abaixo, uma ordem limite pendente aparece antes de executar, para você já se preparar.</p></figcaption></figure>
+        <figure class="shot"><a href="assets/discord-sinais-03dez.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar print atualizado do canal de sinais"><img src="assets/discord-sinais-03dez.png" alt="Discord em 3 de dezembro: operação 27 em acompanhamento com stop cobrindo 100% do lote, tópico de dúvidas e aviso de aumento de 33,3% do lote; operação 26 encerrada acima" width="992" height="774" loading="lazy"></a>
+          <figcaption><h3>📈 #sinais: o card e os avisos</h3><p>Na #027, o stop mostra <b>100% do lote</b>; o aviso abaixo registra um aumento de <b>33,3% do lote</b>. O tópico de dúvidas fica junto da operação. Captura de 03/12/2026: exemplo histórico, não um sinal vigente.</p></figcaption></figure>
         <div class="stack">
           <figure class="shot"><a href="assets/discord-analises.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar print do canal de análises"><img src="assets/discord-analises.jpg" alt="Canal de análises: gráfico BTCUSD de 2 horas com contagem de ondas, região de long, stop e alvo, e tópico para comentários" width="873" height="700" loading="lazy"></a>
-            <figcaption><h3>🧠 #análises</h3><p>O cenário que estou acompanhando, com região de entrada, invalidação e alvo no gráfico. Cada análise tem um tópico para suas perguntas.</p></figcaption></figure>
+            <figcaption><h3>🧠 #análises</h3><p>O cenário que estou acompanhando, com região de entrada, invalidação e alvo no gráfico. Cada análise tem um tópico para suas perguntas. Captura de 02/12/2026.</p></figcaption></figure>
           <figure class="shot"><a href="assets/discord-noticias.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar print do canal de notícias"><img src="assets/discord-noticias.jpg" alt="Canal de notícias: manchete sobre Bitcoin traduzida para o português, com fonte e link para a matéria" width="869" height="700" loading="lazy"></a>
-            <figcaption><h3>📰 #notícias</h3><p>No máximo 3 notícias por dia, só o que mexe com o Bitcoin, com o título em português e o link da matéria.</p></figcaption></figure>
+            <figcaption><h3>📰 #notícias</h3><p>Até 3 notícias por dia, selecionadas para acompanhar o Bitcoin, com título em português, fonte e link da matéria. Captura de 02/12/2026.</p></figcaption></figure>
         </div>
       </div>
     </div></section>
 
+    <section id="gestao"><div class="wrap management">
+      <div>
+        <div class="eyebrow">A gestão também faz parte do sinal</div>
+        <h2>Qual stop mudou?<br>Quanto do lote ele cobre?</h2>
+        <p class="section-lead">Você vê cada nível cadastrado, na ordem em que seria atingido: <b>Stop 1, 2, 3… e Alvo 1, 2…</b>, conforme as ordens da operação.</p>
+        <ul class="benefits">
+          <li><b>Parte da posição, não da sua banca.</b> “25% do lote” indica a parcela da posição coberta pela ordem. Não significa arriscar 25% do seu capital.</li>
+          <li><b>Mudanças identificadas.</b> O aviso informa qual stop ou alvo mudou. Aumentos e saídas parciais também mostram o % do lote quando há dados confirmados.</li>
+          <li><b>O plano disponível, sem adivinhação.</b> Níveis e percentuais aparecem quando cadastrados e comprovados pela leitura da corretora.</li>
+        </ul>
+      </div>
+      <figure class="level-card">
+        <figcaption><span class="eyebrow">Exemplo de leitura</span><h3>Stops registrados na #026</h3><p>03/12/2026 · representação dos níveis informados, não uma operação vigente.</p></figcaption>
+        <div class="level-row"><b>Stop 1</b><span>51.566,8</span><strong>25% do lote</strong></div>
+        <div class="level-row"><b>Stop 2</b><span>50.830,0</span><strong>25% do lote</strong></div>
+        <div class="level-row"><b>Stop 3</b><span>50.500,0</span><strong>100% do lote</strong></div>
+        <p class="level-note">Alvos seguem a mesma organização: Alvo 1, Alvo 2… quando houver mais de um. As ordens podem se sobrepor; as coberturas não são parcelas que precisam somar 100%.</p>
+      </figure>
+    </div></section>
+
     <section id="operacao"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">Do começo ao fim</div><h2>Você acompanha a operação<br>inteira, passo a passo.</h2><p>Não é só a entrada. Você vê tudo o que acontece com a posição até ela fechar, sem precisar ficar perguntando.</p></div>
+      <div class="section-head"><div class="eyebrow">Do começo ao fim</div><h2>Acompanhe o plano<br>e o que acontece com ele.</h2><p>Além dos números do card, você recebe avisos das mudanças confirmadas. Cada operação tem um tópico próprio para perguntas.</p></div>
       <div class="timeline">
-        <div class="tl"><span class="n">01</span><div class="ico" aria-hidden="true">⏳</div><h3>Ordem pendente</h3><p>Coloquei uma ordem limite? Você vê o preço antes de ela executar. Se eu mudar o preço ou cancelar, o card mostra.</p></div>
-        <div class="tl"><span class="n">02</span><div class="ico" aria-hidden="true">🟢</div><h3>Nova operação</h3><p>Executou: o card chega com lado, entrada, stop, alvo e o link para o gráfico com tudo marcado.</p></div>
-        <div class="tl"><span class="n">03</span><div class="ico" aria-hidden="true">🛡️</div><h3>Ajustes na hora</h3><p>Stop movido, alvo ajustado ou saída parcial viram um aviso curto. O card sempre mostra o valor atual.</p></div>
-        <div class="tl"><span class="n">04</span><div class="ico" aria-hidden="true">🏁</div><h3>Encerrada</h3><p>Saída e resultado no card, além de um aviso dizendo se bateu o stop ou o alvo. Depois a operação entra no painel.</p></div>
-        <div class="tl"><span class="n">05</span><div class="ico" aria-hidden="true">💬</div><h3>Dúvidas no tópico</h3><p>Cada operação tem um tópico próprio. A pergunta fica junto do trade, sem se perder no meio da conversa.</p></div>
+        <div class="tl"><div class="ico" aria-hidden="true">⏳</div><h3>Ordem pendente</h3><p>Quando cadastro uma ordem limite, o preço fica visível antes da execução. Ajustes e cancelamentos também aparecem.</p></div>
+        <div class="tl"><div class="ico" aria-hidden="true">📈</div><h3>Entrada executada</h3><p>O card registra o lado e o preço executado, os níveis disponíveis e o link para o gráfico da operação.</p></div>
+        <div class="tl"><div class="ico" aria-hidden="true">🛡️</div><h3>Gestão da posição</h3><p>Veja qual stop ou alvo mudou, os aumentos e as saídas parciais, com a parte do lote envolvida quando confirmada.</p></div>
+        <div class="tl"><div class="ico" aria-hidden="true">🏁</div><h3>Encerramento</h3><p>Com os dados confirmados, a saída e o resultado ficam registrados, seja ganho ou perda, e entram no histórico.</p></div>
       </div>
     </div></section>
 
+    <section id="agenda-macro"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">#agenda-macro</div><h2>O dado saiu.<br>O que ele muda para o Bitcoin?</h2><p>Você acompanha o calendário e, após a divulgação dos indicadores cobertos, recebe o resultado com contexto. Não precisa interpretar um número solto no meio da volatilidade.</p></div>
+      <div class="macro-layout">
+        <figure class="shot"><a href="assets/discord-agenda-macro-03dez.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar resultado macro real no Discord"><img src="assets/discord-agenda-macro-03dez.png" alt="Agenda macro de 3 de dezembro no Discord: resultado do ISM de serviços, leitura bearish para atividade, bullish para preços e resumo de sinais mistos; resultado dos pedidos de seguro-desemprego abaixo" width="994" height="779" loading="lazy"></a><figcaption><h3>O dado vem com contexto.</h3><p>No ISM de serviços, atividade e preços apontaram leituras diferentes: o resumo mostrou <b>sinais mistos</b>. Captura real de 03/12/2026, com fonte e comparação dos valores. Este registro mostra a leitura do dado, não a reação de 5 minutos.</p></figcaption></figure>
+        <div class="macro-grid">
+        <article class="macro-step"><span class="macro-label">Antes da divulgação</span><h3>Saiba o que está no radar.</h3><p>Agenda da semana, resumo diário e aviso 15 minutos antes dos eventos de maior impacto. A cobertura inclui também indicadores como seguro-desemprego, JOLTS e preços do ISM.</p></article>
+        <article class="macro-step featured"><span class="macro-label">Após a divulgação</span><h3>“📊 Saiu”: dado e leitura.</h3><p>Valor divulgado, previsão, anterior e fonte oficial. A leitura usa <b class="bullish">bullish</b> (viés de alta), <b class="bearish">bearish</b> (viés de baixa), neutro ou sinais mistos para explicar a surpresa do dado para o BTC.</p></article>
+        <article class="macro-step"><span class="macro-label">Os 5 minutos seguintes</span><h3>Veja como o BTC reagiu.</h3><p>O post recebe a variação do Bitcoin na WEEX, com máxima e mínima no intervalo. Você acompanha a reação observada junto da leitura do indicador.</p></article>
+        </div>
+      </div>
+      <p class="note">Resultados automáticos para indicadores com fonte integrada, como payroll, CPI, juros, seguro-desemprego, ISM e JOLTS. Nem todo evento da agenda tem esse acompanhamento. Bullish/bearish é uma leitura de contexto, não garantia da direção do preço.</p>
+    </div></section>
+
     <section id="incluido"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">Tudo em uma assinatura</div><h2>O que você recebe<br>na Sala BTC VIP.</h2><p>Um lugar só para operar e entender o Bitcoin: as operações, o raciocínio por trás delas, o que pode mexer no preço hoje e uma comunidade que opera o mesmo mercado.</p></div>
+      <div class="section-head"><div class="eyebrow">Tudo em uma assinatura</div><h2>O que você recebe<br>na Sala BTC VIP.</h2><p>No Discord, você acompanha o mercado e conversa com a comunidade. Na Hubla, acessa as aulas incluídas. O painel reúne o histórico e os gráficos das operações.</p></div>
       <div class="grid">
-        <article class="item featured"><div class="ico" aria-hidden="true">📈</div><h3>Sinais ao vivo</h3><p>Minhas operações reais em BTCUSDT, com entrada, stop, alvo, ajustes e resultado, publicadas no momento da execução.</p></article>
+        <article class="item featured"><div class="ico" aria-hidden="true">📈</div><h3>Sinais ao vivo</h3><p>Minhas operações em BTCUSDT na WEEX, com entrada, níveis cadastrados, ajustes, parciais e resultado quando confirmado.</p></article>
         <article class="item"><div class="ico" aria-hidden="true">🧠</div><h3>Análises</h3><p>Minha leitura do Bitcoin com Ondas de Elliott e NEoWave: do cenário macro às regiões de curto prazo.</p></article>
-        <article class="item"><div class="ico" aria-hidden="true">🌎</div><h3>Agenda macro</h3><p>CPI, juros, payroll e outros eventos que mexem com o preço: agenda da semana, resumo do dia às 7h e aviso 15 min antes.</p></article>
-        <article class="item"><div class="ico" aria-hidden="true">📰</div><h3>Notícias filtradas</h3><p>Até 3 por dia, em português. Sem enxurrada de manchetes, só o que importa para o Bitcoin.</p></article>
-        <article class="item"><div class="ico" aria-hidden="true">📊</div><h3>Painel de desempenho</h3><p>Histórico das operações com filtros por período, long ou short, gain ou loss: acerto, maior ganho, maior perda e fator de lucro.</p></article>
-        <article class="item"><div class="ico" aria-hidden="true">📉</div><h3>Gráfico de cada trade</h3><p>Um toque em “Ver gráfico” e você vê a operação no candle, com as linhas de entrada, stop, alvo e saída.</p></article>
-        <article class="item"><div class="ico" aria-hidden="true">💬</div><h3>Comunidade</h3><p>Bate-papo e canal de dúvidas com quem também opera Bitcoin. Tópicos organizados, sem bagunça.</p></article>
-        <article class="item"><div class="ico" aria-hidden="true">🎓</div><h3>Cursos incluídos</h3><p>Na área de membros: NEoWave Starter, TradingView na Prática, Corretoras na Prática, o Script NEoWave e materiais de apoio.</p></article>
+        <article class="item featured"><div class="ico" aria-hidden="true">🌎</div><h3>Agenda e resultados macro</h3><p>Calendário, aviso dos eventos de maior impacto e, nos indicadores cobertos, dado divulgado, leitura bullish/bearish e reação do BTC em 5 min.</p></article>
+        <article class="item"><div class="ico" aria-hidden="true">📰</div><h3>Notícias filtradas</h3><p>Até 3 por dia, em português, com fonte e link para você consultar a matéria completa.</p></article>
+        <article class="item"><div class="ico" aria-hidden="true">📊</div><h3>Painel de desempenho</h3><p>Histórico com ganhos e perdas, curva de resultados e filtros por período, direção e resultado. Acompanhamento iniciado em 01/12/2026.</p></article>
+        <article class="item"><div class="ico" aria-hidden="true">📉</div><h3>Gráfico de cada trade</h3><p>Veja a operação nos candles, com marcações de entrada e saída e os níveis de stop e alvo disponíveis.</p></article>
+        <article class="item"><div class="ico" aria-hidden="true">💬</div><h3>Comunidade</h3><p>Converse no Discord e tire dúvidas no tópico da análise ou da operação, mantendo o contexto da pergunta.</p></article>
+        <article class="item"><div class="ico" aria-hidden="true">🎓</div><h3>Cursos incluídos</h3><p>Na Hubla: NEoWave Starter, TradingView na Prática, Corretoras na Prática, Script NEoWave e materiais de apoio.</p></article>
       </div>
     </div></section>
 
     <section id="transparencia"><div class="wrap proof">
       <div>
-        <div class="eyebrow">Transparência</div>
-        <h2>Resultado de verdade.<br>Inclusive quando dá errado.</h2>
-        <p class="note" style="font-size:17px;margin-top:0">Não tenho como prometer que toda operação vai dar certo, e ninguém honesto tem. O que posso garantir é que você vê tudo como aconteceu.</p>
+        <div class="eyebrow">Transparência</div><h2>O fechamento fica registrado.<br>Com ganho ou com perda.</h2>
+        <p class="section-lead">A #020, no destaque inicial, e a #026, neste painel, mostram um ganho e uma perda. São exemplos individuais selecionados. O histórico completo é o lugar para acompanhar a sequência das operações.</p>
         <ul>
-          <li><span aria-hidden="true">🤖</span><div><b>Quem publica é o robô.</b> Ele lê a minha conta na corretora e cria o card com o preço da execução. Não sou eu digitando o número depois.</div></li>
-          <li><span aria-hidden="true">📏</span><div><b>Conta simples e igual para todos.</b> O resultado é a variação entre a entrada e a saída, em %, bruta, sem taxas e sem alavancagem.</div></li>
-          <li><span aria-hidden="true">🗂️</span><div><b>Histórico que só cresce.</b> O painel da VIP começou a contar em 01/12/2026, com gains e losses, e cresce a cada operação, à vista de todos os membros.</div></li>
+          <li><span aria-hidden="true">🤖</span><div><b>Dados da corretora.</b> O robô lê minha conta na WEEX e publica as execuções e mudanças confirmadas. Dado sem confirmação não vira resultado estimado.</div></li>
+          <li><span aria-hidden="true">📏</span><div><b>Resultado do sinal.</b> Percentual bruto, sem alavancagem, taxas ou funding. Aumentos e parciais compõem o resultado consolidado da operação.</div></li>
+          <li><span aria-hidden="true">🗂️</span><div><b>Histórico desde 01/12/2026.</b> Ganhos e perdas entram no acompanhamento. Um histórico inicial não comprova rentabilidade futura.</div></li>
         </ul>
       </div>
-      <div>
-        <div class="op" role="img" aria-label="Card real da operação 20 encerrada">
-          <div class="op-title">#020 · Venda (SHORT) BTCUSDT · Encerrada</div>
-          <div class="op-grid"><div><b>Entrada</b>60.100,0</div><div><b>Último stop</b>59.857,6</div><div><b>Último alvo</b>58.650,0</div><div><b>Saída</b>59.071,2</div><div><b>Resultado</b><span class="gain">+1,71%</span></div></div>
-          <div class="op-foot">Sala BTC · WEEX · atualizado às 23h05 (horário de Brasília)</div>
-        </div>
-        <p class="proof-note">Card real da #020: short aberto às 09h18 e encerrado às 18h47 de 02/12/2026.</p>
-      </div>
+      <figure class="shot loss-example"><a href="assets/painel-operacao-026.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar gráfico da operação 26 encerrada com perda"><img src="assets/painel-operacao-026.png" alt="Painel da Sala BTC: operação 26 encerrada com resultado registrado de menos 0,47%, gráfico com várias entradas, saída e último stop" width="1035" height="848" loading="lazy"></a><figcaption><h3>Uma operação com perda também aparece.</h3><p>A #026 ficou registrada no painel com <b class="bearish">−0,47%</b>. O gráfico preserva as marcações das entradas e da saída. Captura de 03/12/2026; exemplo individual, não resultado agregado da sala.</p><a class="button ghost" href="https://app.luistaira.com" target="_blank" rel="noopener noreferrer">Abrir painel</a><p class="note">Acesso de assinante. Seu resultado financeiro depende da execução, do tamanho da posição, dos custos e da sua gestão de risco.</p></figcaption></figure>
     </div></section>
 
     <section id="antes-depois"><div class="wrap">
@@ -316,28 +346,30 @@
 
     <section id="sobre"><div class="wrap"><div class="about-box">
       <div class="eyebrow">Quem está do outro lado</div><h2>Eu sou o Luis Taira.</h2>
-      <p>Sou servidor público e estudo o mercado de Bitcoin há anos, com Ondas de Elliott e NEoWave. Por muito tempo compartilhei só a análise. Na VIP fui além: você vê as operações que eu faço de verdade, com o meu dinheiro, no momento em que acontecem.</p>
+      <p>Sou servidor público e estudo o mercado de Bitcoin há anos, com Ondas de Elliott e NEoWave. Por muito tempo compartilhei só a análise. Na VIP fui além: você acompanha as operações que faço com o meu dinheiro e como gerencio a posição até o encerramento.</p>
       <p>Montei a sala para mostrar a leitura com clareza, inclusive quando ela precisa ser revista. Se o mercado me tirar no stop, você vai ver isso também.</p>
     </div></div></section>
 
     <section id="como-entrar" style="padding-top:20px"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">Como entrar</div><h2>Em poucos minutos<br>você está dentro.</h2></div>
+      <div class="section-head"><div class="eyebrow">Como entrar</div><h2>Da assinatura<br>ao seu acesso no Discord.</h2></div>
       <div class="join">
-        <div class="step"><div class="num">1</div><h3>Assine na Hubla</h3><p>Escolha a assinatura mensal e conclua o pagamento na Hubla, a plataforma segura onde a assinatura fica.</p></div>
-        <div class="step"><div class="num">2</div><h3>Entre no Discord</h3><p>Acesse <a href="https://discord.luistaira.com">discord.luistaira.com</a> e entre com o mesmo e-mail da compra. A conta do Discord é gratuita.</p></div>
-        <div class="step"><div class="num">3</div><h3>Ative as notificações</h3><p>Os canais VIP aparecem para você na hora. Ligue as notificações do #sinais para receber cada operação no celular.</p></div>
+        <div class="step"><div class="num">1</div><h3>Assine na Hubla</h3><p>Conclua a assinatura de R$47/mês na Hubla. A cobrança e o acesso às aulas ficam nessa plataforma.</p></div>
+        <div class="step"><div class="num">2</div><h3>Entre no Discord</h3><p>Acesse <a href="https://discord.luistaira.com">discord.luistaira.com</a> e conecte sua conta gratuita. Se o e-mail for diferente do usado na Hubla, informe o da compra e confirme pelo link enviado a ele.</p></div>
+        <div class="step"><div class="num">3</div><h3>Ative as notificações</h3><p>Com a assinatura validada, os canais VIP são liberados. Ative as notificações do #sinais e do #agenda-macro no app do Discord.</p></div>
       </div>
     </div></section>
 
     <section class="offer" id="assinatura" style="padding-top:30px"><div class="wrap">
       <div class="offer-card">
-        <div>
+        <div class="offer-heading">
           <div class="eyebrow">Sala BTC VIP</div>
-          <h2>Pare de ver o trade depois.<br>Veja na hora.</h2>
-          <p class="note" style="font-size:17px;margin:0">Uma assinatura mensal, tudo incluído.</p>
+          <h2>Operações, gestão e contexto.<br>Para acompanhar o Bitcoin.</h2>
+          <p class="note" style="font-size:17px;margin:0">Conteúdo e comunidade no Discord. Aulas na Hubla. Histórico e gráficos no painel.</p>
+        </div>
+        <div class="offer-details">
           <ul class="offer-list">
-            <li>Sinais ao vivo da WEEX</li><li>Stop, alvo e ajustes em tempo real</li>
-            <li>Análises do Bitcoin</li><li>Agenda macro com aviso 15 min antes</li>
+            <li>Sinais ao vivo da WEEX</li><li>Stops e alvos numerados, com % do lote</li>
+            <li>Análises do Bitcoin</li><li>Agenda macro, resultados e reação do BTC</li>
             <li>Até 3 notícias por dia</li><li>Painel de desempenho com filtros</li>
             <li>Comunidade e tópico de dúvidas por operação</li><li>Cursos e materiais na área de membros</li>
           </ul>
@@ -359,17 +391,19 @@
 
     <section id="duvidas"><div class="wrap"><div class="section-head"><div class="eyebrow">Perguntas frequentes</div><h2>Antes de entrar.</h2></div><div class="faq">
       <details><summary>Preciso operar na WEEX?</summary><p>Não. As operações são da minha conta na WEEX, em BTCUSDT, mas você pode acompanhar e operar na corretora que preferir. Os preços podem variar um pouco de uma corretora para outra. O tamanho da posição e o risco são decisão sua.</p></details>
-      <details><summary>Preciso entender de gráfico?</summary><p>Não para acompanhar os sinais: cada card mostra entrada, stop e alvo de forma direta. Se quiser entender o porquê, as análises explicam o cenário e os cursos incluídos ensinam o método e a gestão de risco.</p></details>
+      <details><summary>Preciso entender de gráfico?</summary><p>Você pode acompanhar os cards sem dominar a análise gráfica, mas precisa entender ordens, stops e tamanho da posição antes de operar. As aulas incluídas ajudam nessa base; as análises explicam o cenário.</p></details>
       <details><summary>Quantas operações por mês?</summary><p>Não tem número fixo. Eu opero quando o mercado dá condição, e forçar entrada para ter volume seria pior para você. Entre uma operação e outra, as análises, a agenda e as notícias mantêm você por dentro.</p></details>
       <details><summary>É copy trade ou execução automática?</summary><p>Não. A sala não opera por você nem acessa a sua conta. Você recebe a operação e decide se vai entrar, com qual tamanho e qual risco.</p></details>
-      <details><summary>Preciso de Discord? Funciona no celular?</summary><p>Sim, você precisa de uma conta no Discord, que é gratuita. Funciona no celular (Android e iPhone) e no computador. Ligando as notificações do #sinais, cada operação chega como notificação.</p></details>
-      <details><summary>Como é calculado o resultado?</summary><p>É a variação percentual entre o preço de entrada e o de saída, bruta: sem taxas e sem alavancagem. Assim todo mundo compara do mesmo jeito, qualquer que seja o tamanho da posição.</p></details>
+      <details><summary>Preciso de Discord? Funciona no celular?</summary><p>Sim, você precisa de uma conta no Discord, que é gratuita. Funciona no celular (Android e iPhone) e no computador. Sinais, análises, agenda macro, notícias e comunidade são entregues no Discord. Ative as notificações dos canais que quiser acompanhar.</p></details>
+      <details><summary>Como é calculado o resultado?</summary><p>O painel mostra o resultado percentual bruto do sinal sobre as entradas, consolidando aumentos e saídas parciais, sem alavancagem, taxas ou funding. Ele não representa o retorno sobre o saldo da sua conta.</p></details>
+      <details><summary>Os sinais também chegam pelo Telegram?</summary><p>Não. A entrega VIP de sinais e a comunidade ficam no Discord. O canal público Sala BTC no Telegram é de divulgação e não substitui a assinatura. As aulas e a cobrança continuam na Hubla.</p></details>
+      <details><summary>O resultado macro sai para todo evento?</summary><p>Não. A agenda cobre mais eventos do que o acompanhamento automático dos resultados. Nos indicadores com fonte integrada, o post reúne o valor divulgado, a comparação com previsão ou anterior e a leitura bullish/bearish, neutra ou mista; depois recebe a reação do BTC nos cinco minutos seguintes.</p></details>
       <details><summary>É garantia de lucro?</summary><p>Não. Haverá operações com perda, e elas aparecem no card e no painel como as de ganho. Bitcoin e operações alavancadas envolvem risco de perda, inclusive total do capital usado.</p></details>
       <details><summary>Posso cancelar quando quiser?</summary><p>Sim. A assinatura é mensal e sem fidelidade. Você cancela a renovação pela Hubla e mantém o acesso até o fim do período já pago.</p></details>
     </div></div></section>
 
     <section class="final"><div class="wrap"><div class="final-box">
-      <div><h2>A próxima operação pode sair hoje.</h2><p>Quem está dentro recebe na hora. Quem está fora vê depois.</p></div>
+      <div><h2>Acompanhe o plano.<br>Entenda as mudanças.</h2><p>Minhas operações, análises e contexto para o Bitcoin, com uma comunidade para acompanhar junto. R$47/mês, sem fidelidade.</p></div>
       <a class="button big" href="#assinatura">Entrar na Sala BTC VIP</a>
     </div></div></section>
   </main>
